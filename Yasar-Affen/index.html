@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>MERN Task Manager</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.svg" />
+
+    <!-- TailwindCSS CDN (works without PostCSS) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Extra styles -->
+    <style>
+      .card-hover:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        transition: 0.3s ease;
+      }
+    </style>
+  </head>
+
+  <body class="bg-slate-50">
+    <div id="root"></div>
+
+    <!-- Your React entry file -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
